@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RunStyle — Promociones en zapatillas y ropa deportiva</title>
+  <meta name="description" content="Ofertas y novedades en zapatillas y ropa deportiva. Encuentra lo último en rendimiento y estilo." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{--accent:#111827;--muted:#6b7280;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#0f172a; background:var(--bg)}
+    header{background:white; padding:28px 20px; box-shadow:0 2px 8px rgba(16,24,40,0.04); display:flex; align-items:center; justify-content:space-between}
+    .logo{display:flex; gap:12px; align-items:center}
+    .logo .mark{width:44px; height:44px; background:linear-gradient(135deg,#111827,#334155); border-radius:12px}
+    nav a{margin-left:18px; color:var(--muted); text-decoration:none}
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:32px; padding:56px 20px; align-items:center; max-width:1200px; margin:0 auto}
+    .eyebrow{color:var(--muted); font-weight:600}
+    h1{font-size:40px; margin:12px 0}
+    p.lead{color:var(--muted); line-height:1.6}
+    .ctas{margin-top:22px}
+    .btn{display:inline-block; padding:12px 18px; border-radius:10px; text-decoration:none; font-weight:700}
+    .btn-primary{background:#111827; color:white}
+    .btn-outline{border:2px solid #111827; color:#111827; background:transparent; margin-left:12px}
+    .card{background:white; padding:18px; border-radius:14px; box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .product{display:flex; gap:12px; align-items:center}
+    .product img{width:100px; height:100px; object-fit:cover; border-radius:12px}
+    footer{padding:28px 20px; color:var(--muted); font-size:14px; text-align:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr; padding:28px} .product img{width:84px;height:84px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="mark" aria-hidden></div>
+      <div>
+        <div style="font-weight:800">RunStyle</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px">Tienda & promociones</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#novedades">Novedades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Promociones exclusivas</div>
+        <h1>Las mejores zapatillas y ropa deportiva — calidad y estilo</h1>
+        <p class="lead">Encuentra selecciones curadas de las marcas líderes en rendimiento. Ofertas semanales, envíos rápidos y atención personalizada.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#ofertas">Ver Ofertas</a>
+          <a class="btn btn-outline" href="#contacto">Contacto</a>
+        </div>
+
+        <div style="margin-top:28px; display:grid; grid-template-columns:repeat(2,1fr); gap:12px">
+          <div class="card">
+            <strong>Envío 24/48h</strong>
+            <div style="color:var(--muted); margin-top:6px">En pedidos seleccionados dentro de la península</div>
+          </div>
+          <div class="card">
+            <strong>Soporte experto</strong>
+            <div style="color:var(--muted); margin-top:6px">Asesoramiento sobre tallas y rendimiento</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <div style="font-weight:700; margin-bottom:8px">Oferta destacada</div>
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1528701800484-6c8b6d6d3b46?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Zapatillas deportivas">
+          <div>
+            <div style="font-weight:700">Zapatillas Runner X</div>
+            <div style="color:var(--muted); margin-top:4px">Desde 89,99 €</div>
+            <div style="margin-top:12px"><a class="btn btn-primary" href="#">Comprar</a></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="ofertas" style="max-width:1200px;margin:40px auto;padding:0 20px">
+      <h2>Ofertas de la semana</h2>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:12px">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="producto" style="width:100%; height:160px; object-fit:cover; border-radius:10px">
+          <div style="margin-top:10px"><strong>Modelo A</strong><div style="color:var(--muted)">Oferta - 20%</div></div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517423568366-8b83523034fd?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="producto" style="width:100%; height:160px; object-fit:cover; border-radius:10px">
+          <div style="margin-top:10px"><strong>Modelo B</strong><div style="color:var(--muted)">Nueva temporada</div></div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1515548212951-4f9f3f8b4b0d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="producto" style="width:100%; height:160px; object-fit:cover; border-radius:10px">
+          <div style="margin-top:10px"><strong>Modelo C</strong><div style="color:var(--muted)">Últimas tallas</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" style="max-width:900px;margin:40px auto;padding:0 20px">
+      <h2>Contacto</h2>
+      <form style="display:grid; gap:10px; margin-top:12px">
+        <input placeholder="Nombre" required style="padding:12px; border-radius:8px; border:1px solid #e6e9ef">
+        <input placeholder="Email" type="email" required style="padding:12px; border-radius:8px; border:1px solid #e6e9ef">
+        <textarea placeholder="Tu consulta" rows="4" style="padding:12px; border-radius:8px; border:1px solid #e6e9ef"></textarea>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> RunStyle — Todos los derechos reservados.
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
